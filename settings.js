@@ -1,7 +1,7 @@
 const fs = require('fs')
 const chalk = require('chalk')
 
-global.sessionID = process.env.SESSIONID || "KAVI-X-SESSION-ID~8qknhaiK#-l4rSm7z9LWBaGJzkdRoMtnjzY4av2OgjQ0P1iEf8Qs"
+global.sessionID = process.env.SESSIONID || "KAVI-X-SESSION-ID~vXRH0SSB#btlcgpGnII8PLl-HFqG6x1wcxn4IfY1GysyuRLuJ3yE"
 global.mongodburi = process.env.MONGODB_URI || "mongodb+srv://cyberkavi011_db_user:cyberkavi011_db_user@kavi-x-md-movie-bot-new.scruxlq.mongodb.net/0766577249-kavi-x-md-movie-bot-v2?appName=kavi-x-md-movie-bot-new-v"
 global.botname = process.env.BOTNAME || "KAVI-X MD"
 global.ownernumber = process.env.OWNERNUMBER || "94766577249"
